@@ -1,0 +1,40 @@
+import { FaEnvelope, FaFacebook, FaGithub, FaLinkedin } from "react-icons/fa";
+
+const ContactUS = () => {
+  return (
+    <form
+      id="contact"
+      className="card card-border items-center outline-2 outline-offset-4 outline-primary mx-auto py-12"
+      data-theme="halloween"
+    >
+      <h2 className="text-5xl font-bold my-5 text-center">Contact US</h2>
+      <div className="flex flex-col md:flex-row justify-center gap-12">
+        <div className="flex items-center justify-center gap-4">
+          <FaEnvelope className="text-2xl mx-auto" />
+          tasmimonu097@gmail.com
+        </div>
+        <a
+          href="https://github.com/tasmim-anu"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex items-center justify-center gap-4"
+        >
+          <FaGithub className="text-2xl mx-auto" />
+          @tasmim-anu
+        </a>
+
+        <a
+          href="https://www.facebook.com/tasmim.anu.2024/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex items-center justify-center gap-4"
+        >
+          <FaFacebook className="text-2xl mx-auto" />
+          @ tasmim.anu.2024
+        </a>
+      </div>
+    </form>
+  );
+};
+
+export default ContactUS;
